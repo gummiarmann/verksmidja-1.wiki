@@ -4,4 +4,5 @@
 * Helstu vandamálin voru að maður þurfi að groupa hole og solid saman.
 Þegar að eg var buinn að groupa þá gat eg ekki sækkað eða minnkað boxið
 
-* [mynd af hulstrinu mínu]  
+* [mynd af hulstrinu mínu](https://github.com/gummiarmann/verksmidja-1/blob/master/myndir/Capture.PNG)
+* 
