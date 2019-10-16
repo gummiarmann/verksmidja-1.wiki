@@ -7,7 +7,7 @@
 * Ég notaði tinkercad þegar að eg gerði þetta hulstur.
 * Ég byrjaði á að setja tilbúna teikningu sem var i tinkercad inn. Siðan setti ég kassa sem var holes til að gera götin fyrir innstungunar.
 * Siðan endaði ég á að nota sömu teikningu og breyta henni í lok og ég gerði siðan göt á lokið.
-* ![hulstrið mitt](file:///C:/Users/gummi/Pictures/myndir/Capture.PNG)
+* ![hulstrið mitt](https://github.com/gummiarmann/verksmidja-1/blob/master/myndir/Capture.PNG)
 
 
 * [linkur á tinkercadið](https://www.tinkercad.com/things/8uLwcd0GXMD-surprising-luulia)
