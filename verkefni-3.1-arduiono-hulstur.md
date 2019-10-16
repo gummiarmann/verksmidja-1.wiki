@@ -9,4 +9,6 @@
 * Siðan endaði ég á að nota sömu teikningu og breyta henni í lok og ég gerði siðan göt á lokið.
 * ![hulstrið mitt](file:///C:/Users/gummi/Pictures/myndir/Capture.PNG)
 
+
+* [linkur á tinkercadið](https://www.tinkercad.com/things/8uLwcd0GXMD-surprising-luulia)
 * [3d mynda af hulstrinu mínu](https://github.com/gummiarmann/verksmidja-1/blob/master/Surprising%20Luulia%20(2).stl)
