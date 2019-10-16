@@ -1,4 +1,4 @@
-# skýrslan mín
+# verkferlið
 * Ég gerði arduino hulstur. það nota eg til að vernda arduinoinn minn.
 
 * Helstu vandamálin voru að maður þurfi að groupa hole og solid saman.
