@@ -2,7 +2,7 @@
 
 * Þegar eg gerði þennann kassa þá notaði ég inkscape.
 * Ég byrjaði á að downloada inkscape.
-* Siðan fór ég inn á [þessa síðu](https://github.com/paulh-rnd/TabbedBoxMaker)
+* Hér er linkur á siðuna sem eg notaði til að fá lazer cutter extensionið [smelltu her til að fara á hana.](https://github.com/paulh-rnd/TabbedBoxMaker)
 * Þar fékk ég aðgang af teikningu af kassanum.
 * Eftir að eg gerði það setti ég nafnið mitt á það.
 * Ég nota þennann kassa til að passa upp á arduinio, breadboardi og nokkrar snúrur.
