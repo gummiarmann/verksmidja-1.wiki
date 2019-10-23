@@ -1,1 +1,1 @@
-a
+þegar eg gerði þennann kassa þá notaði ég inkscape.
