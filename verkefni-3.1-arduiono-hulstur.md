@@ -12,3 +12,4 @@
 ## teikningar
 * [linkur á tinkercadið](https://www.tinkercad.com/things/8uLwcd0GXMD-surprising-luulia)
 * [3d mynda af hulstrinu mínu](https://github.com/gummiarmann/verksmidja-1/blob/master/Surprising%20Luulia%20(2).stl)
+![mynd af hulstrinu í notkun](https://github.com/gummiarmann/verksmidja-1/blob/master/myndir/arduinoboxjpeg.jpeg)
