@@ -10,3 +10,10 @@
 * Hver er munurinn á digtial og analog input pinnum?  **Munurinn er að digital oftast output pinni**
 * Hjá sumum digital pinnum er tilda merki (~) fyrir PWM. Hvað er e. Pulse Width Modulation
  (PWM) og fyrir hvað er það notað?   **Til að stjórna styrkleika LEDsins.** 
+
+* kóðinn fyrir blink verkefni 4.2
+* [kóðinn 4.2](https://github.com/gummiarmann/verksmidja-1/blob/master/verk%20arduino%20kode%20v.4.2)
+
+* kóðinn fyrir RGB LED verkefni 4.3
+
+* [kóðinn 4.3](https://github.com/gummiarmann/verksmidja-1/blob/master/verk%20arduino%20kode%20v.4.3)
