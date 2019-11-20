@@ -1,12 +1,14 @@
 * 5.1 Pushbutton (Digital Input) (2%)
  * * Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð (GND)? **svar:** **Þá verður ljósið kveikt**
  * * Afhverju þarf pinni 2 að vera tengdur við jörð? **svar:** **annars verpur það floaing state**
- * * Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt. **svar:** **[Kóðinn](https://github.com/gummiarmann/verksmidja-1/blob/master/verk%205%20code)**
+ * * Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt. **svar:** **[Kóðinn](https://github.com/gummiarmann/verksmidja-1/blob/master/verk%205%20code)** og **[videóið](https://youtu.be/OSGcnt0KGac)**
 * 5.2 Potentiometer (Analog Input)(2%)
- * * Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með? 
+ * * Arduino er með 10 bita analog to digital converter (ADC). 1 Hvernig virkar ADC og 2 hvaða gildi er verið að vinna með? **svar 1:** **ADC er kerfi sem breytir analog signali yfir í digital signal**
+**svar 2:** **gildin úr potentialmetrinum**
  * * Hvað gerist ef við tengjum digital skynjara við analog pinna?
+**svar:** ****
 * 5.3 Using the Serial Monitor (2%)
- * * Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?
+ * * 1 Hvað þýðir 9600 baud í Serial.begin(9600) og 2 hvað gerist ef þú breytir gildinu?
 * 5.4 Photoresistor (Analog Input) (2%)
  * * Útskýrðu færibreyturnar og gildin í map fallinu. 
 Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255?
